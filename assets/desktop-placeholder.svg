@@ -1,0 +1,10 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="620" rx="30" fill="#F3F7FF"/>
+  <rect x="80" y="70" width="740" height="430" rx="24" fill="#FFFFFF" stroke="#D4DFF8" stroke-width="3"/>
+  <rect x="120" y="112" width="210" height="346" rx="16" fill="#EFF4FF"/>
+  <rect x="354" y="112" width="430" height="150" rx="16" fill="#EFF4FF"/>
+  <rect x="354" y="278" width="200" height="180" rx="16" fill="#EFF4FF"/>
+  <rect x="584" y="278" width="200" height="180" rx="16" fill="#EFF4FF"/>
+  <rect x="330" y="526" width="240" height="24" rx="12" fill="#C7D6FF"/>
+  <text x="255" y="42" fill="#2A4CCB" font-size="24" font-family="Arial, sans-serif" font-weight="700">Desktop App Placeholder</text>
+</svg>

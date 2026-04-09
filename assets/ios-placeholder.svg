@@ -1,0 +1,12 @@
+<svg width="420" height="780" viewBox="0 0 420 780" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="780" rx="52" fill="#EAF0FF"/>
+  <rect x="36" y="26" width="348" height="728" rx="42" fill="#101827"/>
+  <rect x="54" y="86" width="312" height="640" rx="28" fill="#F8FAFF"/>
+  <rect x="84" y="128" width="252" height="24" rx="12" fill="#C9D8FF"/>
+  <rect x="84" y="174" width="252" height="190" rx="18" fill="#E2EAFF"/>
+  <rect x="84" y="390" width="252" height="18" rx="9" fill="#D6E2FF"/>
+  <rect x="84" y="422" width="220" height="18" rx="9" fill="#D6E2FF"/>
+  <rect x="84" y="454" width="252" height="18" rx="9" fill="#D6E2FF"/>
+  <rect x="84" y="516" width="252" height="120" rx="18" fill="#E2EAFF"/>
+  <text x="89" y="690" fill="#2A4CCB" font-size="22" font-family="Arial, sans-serif" font-weight="700">iOS Mockup Placeholder</text>
+</svg>

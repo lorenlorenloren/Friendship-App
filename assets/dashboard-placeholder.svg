@@ -1,0 +1,9 @@
+<svg width="960" height="600" viewBox="0 0 960 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="600" rx="32" fill="#F8FAFF"/>
+  <rect x="40" y="40" width="880" height="70" rx="14" fill="#E4ECFF"/>
+  <rect x="40" y="140" width="270" height="420" rx="18" fill="#FFFFFF" stroke="#D4DFF8"/>
+  <rect x="330" y="140" width="590" height="250" rx="18" fill="#FFFFFF" stroke="#D4DFF8"/>
+  <rect x="330" y="410" width="280" height="150" rx="18" fill="#FFFFFF" stroke="#D4DFF8"/>
+  <rect x="640" y="410" width="280" height="150" rx="18" fill="#FFFFFF" stroke="#D4DFF8"/>
+  <text x="60" y="86" fill="#2A4CCB" font-size="26" font-family="Arial, sans-serif" font-weight="700">Dashboard Placeholder</text>
+</svg>
